@@ -155,7 +155,7 @@ services:
       context: ./frontend
       dockerfile: Dockerfile
       args:
-        VITE_SERVER_URL: ${VITE_SERVER_URL:-http://localhost:3000}
+        VITE_SERVER_URL: ${VITE_SERVER_URL-http://localhost:3000}
         VITE_FIREBASE_API_KEY: ${VITE_FIREBASE_API_KEY:-}
     restart: unless-stopped
     ports:
