@@ -4,6 +4,10 @@ MAP is a full-stack AI workspace for conversations, web research, and code gener
 
 > **Backend API documentation:** every endpoint, request/response body, error code and data model is explained in [docs/BACKEND_API.md](docs/BACKEND_API.md).
 
+## Demo
+
+[Watch the MAP demo on YouTube](https://www.youtube.com/watch?v=mL4RQrMoM_Q)
+
 ## Features
 
 - Google sign-in with Firebase Authentication and server-side Firebase token verification.
