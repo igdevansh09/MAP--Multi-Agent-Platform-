@@ -2,6 +2,8 @@
 
 MAP is a full-stack AI workspace for conversations, web research, and code generation. It combines a React client, an Express API gateway, independent backend services, LangGraph routing, persistent conversation history, and an editable artifact preview.
 
+> **Backend API documentation:** every endpoint, request/response body, error code and data model is explained in [docs/BACKEND_API.md](docs/BACKEND_API.md).
+
 ## Features
 
 - Google sign-in with Firebase Authentication and server-side Firebase token verification.
@@ -159,6 +161,8 @@ All browser requests go through the gateway. Authentication is cookie-based afte
 
 An agent request accepts `prompt`, `conversationId`, and an optional `agent` value (`auto`, `chat`, `search`, or `coding`). Responses contain `answer` and may contain `images` or `artifacts`.
 
+For full request and response examples, validation rules, error messages, data models and agent internals, see the [Backend API Reference](docs/BACKEND_API.md).
+
 ## Artifacts and preview security
 
 Code-generation artifacts are stored on assistant messages as files with names and contents. In the frontend, users can switch between Code and Preview, edit files in Monaco, copy or download the selected file, and open the preview in a separate window.
@@ -181,6 +185,8 @@ frontend/
   src/features/            Frontend API operations
   src/stores/              Zustand conversation, message, and user stores
   Dockerfile               Vite build served by Nginx
+docs/
+  BACKEND_API.md           Detailed backend endpoint reference
 docker-compose.yml         Full local stack
 ```
 
